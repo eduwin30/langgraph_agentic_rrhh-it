@@ -1,6 +1,17 @@
 # Proyecto LangChain Agentic RRHH & IT
 
-Este proyecto contiene herramientas y utilidades para gestión de RRHH/IT utilizando LangChain y Google Generative AI.
+Este proyecto contiene herramientas y utilidades para la gestión de RRHH/IT utilizando LangChain, LangGraph y Google Generative AI.
+
+## Dependencias principales
+
+- [LangChain](https://python.langchain.com/)
+- [LangChain Core](https://python.langchain.com/docs/modules/core)
+- [LangChain Community](https://python.langchain.com/docs/integrations/community)
+- [LangChain Google GenAI](https://python.langchain.com/docs/integrations/providers/google_genai)
+- [LangGraph](https://github.com/langchain-ai/langgraph)
+- [python-dotenv](https://pypi.org/project/python-dotenv/)
+
+Todas las dependencias necesarias están listadas en `requirements.txt`.
 
 ## Requisitos
 
@@ -33,15 +44,18 @@ Este proyecto contiene herramientas y utilidades para gestión de RRHH/IT utiliz
 
 ## Ejecución
 
-Para iniciar el proyecto, ejecuta:
+Para iniciar el proyecto, ejecuta el script principal:
 
 ```bash
 python3 -m agentic.index
 ```
 
+Este comando inicializa el agente principal, cargando las herramientas personalizadas y la integración con Google Generative AI para tareas de RRHH/IT.
+
 ## Estructura del proyecto
 
-- `agentic/index.py`: Script principal del proyecto.
+- `agentic/index.py`: Script principal del proyecto, punto de entrada del agente.
+- `agentic/langgraph_agent.py`: Lógica del agente basada en LangGraph.
 - `agentic/tools.py`: Herramientas y utilidades personalizadas.
 - `agentic/memoria/`: Archivos de memoria y datos.
 - `.env`: Variables de entorno (no incluido por seguridad).
@@ -49,6 +63,7 @@ python3 -m agentic.index
 ## Notas
 
 - Asegúrate de tener configurado el API token de Gemini (Google Generative AI) en tu archivo `.env` bajo la variable `GEMINI_API_KEY`.
-- Si agregas nuevas dependencias, recuerda actualizar `requirements.txt`.
+- Si agregas nuevas dependencias, recuerda actualizar `requirements.txt` y esta documentación si es necesario.
+- Para más información sobre LangChain y LangGraph, consulta la documentación oficial de cada proyecto.
 
 ---
